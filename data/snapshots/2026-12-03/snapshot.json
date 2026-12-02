@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-12-03T06:37:56.321761+08:00",
+  "day": "2026-12-03",
+  "repos": [
+    {
+      "repo": "anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "stars": 157908,
+      "forks": 25147,
+      "open_issues": 16014,
+      "updated_at": "2026-12-02T22:35:18Z",
+      "pushed_at": "2026-12-02T19:07:34Z",
+      "archived": false,
+      "latest_release": {
+        "tag": "v2.1.334",
+        "name": "v2.1.334",
+        "published_at": "2026-12-01T22:12:28Z"
+      },
+      "label": "Claude Code"
+    },
+    {
+      "repo": "openai/codex",
+      "description": "Lightweight coding agent that runs in your terminal",
+      "stars": 137127,
+      "forks": 21721,
+      "open_issues": 29293,
+      "updated_at": "2026-12-02T22:35:48Z",
+      "pushed_at": "2026-12-02T22:02:02Z",
+      "archived": false,
+      "latest_release": {
+        "tag": "rust-v0.173.0",
+        "name": "0.173.0",
+        "published_at": "2026-12-02T02:16:28Z"
+      },
+      "label": "Codex CLI"
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "stars": 109529,
+      "forks": 15068,
+      "open_issues": 792,
+      "updated_at": "2026-12-02T22:31:19Z",
+      "pushed_at": "2026-12-02T18:58:35Z",
+      "archived": false,
+      "latest_release": {
+        "tag": "v0.73.0-preview.2",
+        "name": "Release v0.73.0-preview.2",
+        "published_at": "2026-12-02T05:25:42Z"
+      },
+      "label": "Gemini CLI"
+    },
+    {
+      "repo": "opencode-ai/opencode",
+      "description": "A powerful AI coding agent. Built for the terminal.",
+      "stars": 13948,
+      "forks": 2367,
+      "open_issues": 157,
+      "updated_at": "2026-12-02T20:03:10Z",
+      "pushed_at": "2025-09-18T02:54:28Z",
+      "archived": true,
+      "latest_release": {
+        "tag": "v0.0.55",
+        "name": "v0.0.55",
+        "published_at": "2025-06-27T06:51:34Z"
+      },
+      "label": "OpenCode (archived)"
+    }
+  ],
+  "cursor_signals_en": [
+    "Cursor added 30+ marketplace plugins from major SaaS partners.",
+    "Cursor Automations now support scheduled and event-triggered cloud agents.",
+    "Cursor can be used in JetBrains IDEs via ACP integration."
+  ],
+  "cursor_signals_zh": [
+    "Cursor 新增 30+ 个市场插件，覆盖多家主流 SaaS 生态。",
+    "Cursor Automations 已支持定时与事件触发的云端代理。",
+    "Cursor 通过 ACP 接入 JetBrains IDE。"
+  ]
+}
