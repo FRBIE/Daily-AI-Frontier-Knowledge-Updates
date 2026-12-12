@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-12T00:17:24.268877+08:00",
+  "generated_at": "2026-12-12T23:31:15.267741+08:00",
   "day": "2026-12-12",
   "repos": [
     {
       "repo": "anthropics/claude-code",
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-      "stars": 158985,
-      "forks": 25294,
-      "open_issues": 13167,
-      "updated_at": "2026-12-11T16:16:51Z",
-      "pushed_at": "2026-12-11T16:05:22Z",
+      "stars": 159053,
+      "forks": 25133,
+      "open_issues": 12614,
+      "updated_at": "2026-12-12T15:16:32Z",
+      "pushed_at": "2026-12-12T01:35:26Z",
       "archived": false,
       "latest_release": {
-        "tag": "v2.1.345",
-        "name": "v2.1.345",
-        "published_at": "2026-12-10T22:04:55Z"
+        "tag": "v2.1.346",
+        "name": "v2.1.346",
+        "published_at": "2026-12-11T19:54:56Z"
       },
       "label": "Claude Code"
     },
     {
       "repo": "openai/codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 137961,
-      "forks": 21843,
-      "open_issues": 30344,
-      "updated_at": "2026-12-11T16:01:07Z",
-      "pushed_at": "2026-12-11T16:07:06Z",
+      "stars": 138060,
+      "forks": 21854,
+      "open_issues": 30488,
+      "updated_at": "2026-12-12T15:23:09Z",
+      "pushed_at": "2026-12-12T08:40:41Z",
       "archived": false,
       "latest_release": {
-        "tag": "rust-v0.177.1",
-        "name": "0.177.1",
-        "published_at": "2026-12-11T05:52:49Z"
+        "tag": "rust-v0.177.3",
+        "name": "0.177.3",
+        "published_at": "2026-12-11T23:26:08Z"
       },
       "label": "Codex CLI"
     },
     {
       "repo": "google-gemini/gemini-cli",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-      "stars": 109908,
-      "forks": 15140,
-      "open_issues": 842,
-      "updated_at": "2026-12-11T14:59:24Z",
-      "pushed_at": "2026-12-11T01:33:36Z",
+      "stars": 109916,
+      "forks": 15143,
+      "open_issues": 840,
+      "updated_at": "2026-12-12T15:04:41Z",
+      "pushed_at": "2026-12-12T01:16:46Z",
       "archived": false,
       "latest_release": {
-        "tag": "v0.75.0-nightly.20261211.g3b93d2ada",
-        "name": "Release v0.75.0-nightly.20261211.g3b93d2ada",
-        "published_at": "2026-12-11T01:33:36Z"
+        "tag": "v0.75.0-nightly.20261212.g2ecf9dce4",
+        "name": "Release v0.75.0-nightly.20261212.g2ecf9dce4",
+        "published_at": "2026-12-12T01:16:46Z"
       },
       "label": "Gemini CLI"
     },
     {
       "repo": "opencode-ai/opencode",
       "description": "A powerful AI coding agent. Built for the terminal.",
-      "stars": 13968,
-      "forks": 2369,
+      "stars": 13954,
+      "forks": 2220,
       "open_issues": 157,
-      "updated_at": "2026-12-11T13:15:37Z",
+      "updated_at": "2026-12-12T12:22:23Z",
       "pushed_at": "2025-09-18T02:54:28Z",
       "archived": true,
       "latest_release": {
